@@ -6,6 +6,7 @@
   * [AssertJ Assertions Generator](https://joel-costigliola.github.io/assertj/assertj-assertions-generator.html)
 * MySQL
 * Spring Boot
+* [Freemarker](https://freemarker.apache.org/)
 * Maven
 
 ❗ Technologies of old legacy KgParser:
