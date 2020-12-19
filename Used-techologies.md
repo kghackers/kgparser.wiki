@@ -8,6 +8,7 @@
 * Spring Boot
 * [FreeMarker](https://freemarker.apache.org/)
 * Maven
+* [Jackson](https://github.com/FasterXML/jackson) — java objects from/to JSON conversion.
 
 ❗ Technologies of old legacy KgParser:
 * [Kefir](https://github.com/dmitry-weirdo/pda-kefir) — we need to get rid of this and replace with standard libraries. This will also simplify the CI cycle (no need to clone kefir from other GitHub repo).
