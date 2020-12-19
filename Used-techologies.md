@@ -9,7 +9,9 @@
 * [FreeMarker](https://freemarker.apache.org/)
 * Maven
 * [Jackson](https://github.com/FasterXML/jackson) — java objects from/to JSON conversion.
+* [AWS EC2](https://aws.amazon.com/ec2/) instance — to execute the data downloading requests
+* [AWS S3](https://aws.amazon.com/s3/) — [to host the static web pages](https://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html) of the statistics.
 
 ❗ Technologies of old legacy KgParser:
-* [Kefir](https://github.com/dmitry-weirdo/pda-kefir) — we need to get rid of this and replace with standard libraries. This will also simplify the CI cycle (no need to clone kefir from other GitHub repo).
+* [Kefir](https://github.com/dmitry-weirdo/pda-kefir) — we need to get rid of this and replace it with standard libraries. This will also simplify the CI cycle (no need to clone kefir from other GitHub repo).
 * [Firebird](https://firebirdsql.org/) — should be replaced with MySQL.
