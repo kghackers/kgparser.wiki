@@ -1,8 +1,8 @@
 # Глоссарий
 - KG-API — API Клавогонок
 - `userId` / `playerId` — идентификатор пользователя. Оба термина могут использоваться, они взаимозаменямы. Два названия связаны с кашей в KG-API, где используется и `user`, и `player`.
-- `/get-summary` — 
-- `/get-index-data` — 
+- `/get-summary` — запрос вида http://klavogonki.ru/api/profile/get-summary?id=242585.
+- `/get-index-data` — запрос вида http://klavogonki.ru/api/profile/get-index-data?userId=242585
 
 
 # Как это работает  
