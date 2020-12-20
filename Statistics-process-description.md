@@ -7,6 +7,12 @@
 
 # Как это работает  
 
+## Общая high-level схема, без подробностей
+- Выполняются запросы к KG-API для заданного диапазона юзеров, например `playerId in [1; 625000]`.
+- Запросы из KG-API сохраняются в JSON-файлы
+- JSON-файлы преобразуются через MapStruct в JPA-сущности `PlayerEntity`.
+- `PlayerEntity` сохраняются в базу MySQL.
+
 ## Скачивание данных из KG-API
 - В `PlayerSummaryDownloader` запускаются `GET` запросы к API Клавогонок в заданном интервале `[fromPlayerId; toPlayerId]`.
 - На текущий момент запускаются только запросы `/get-summary` и `/get-index-data`. Будут добавлены как минимум запросы на саммари статистики и на ачивки.
@@ -27,7 +33,7 @@
 - На текущий момент там одна плоская таблица `Player`. 
   - Таблице соответствует JPA-сущность `PlayerEntity`.
   - Далее будут уже другие таблицы для ачивок, словарей (возможно) и данных по словарям. 
-  - Ответы от `/get-summary` и `/get-index-data` агрегируются в один объект `PlayerJsonData` в `PlayerJsonParser`.
+  - Ответы от `/get-summary` и `/get-index-data` парсятся через Jackson в Java-объекты и агрегируются в один объект `PlayerJsonData` в `PlayerJsonParser`.
     - ❗ `PlayerJsonParser` содержит валидацию данных, которая была ослаблена под текущий набор данных. Теоретически на новых проблемных случаях эта валидация может упасть.
   - `PlayerJsonData` преобразуется в `PlayerEntity` через MapStruct Mapper `PlayerMapper`.
 - Для работы с БД создан SpringBoot-модуль, причём это консольное приложение, без веба: `KgParserApplication implements CommandLineRunner`.
