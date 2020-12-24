@@ -9,6 +9,8 @@
 * [FreeMarker](https://freemarker.apache.org/)
 * Maven
 * [Jackson](https://github.com/FasterXML/jackson) — java objects from/to JSON conversion.
+* [Apache POI](https://poi.apache.org/) — export from Java to Excel. Very low-level (we have to export all cells)
+* [Zip4j](https://github.com/srikanth-lingala/zip4j) — useful Java library for simply zipping/unzipping files. Used to zip Excel (XLSX) files.
 * [AWS EC2](https://aws.amazon.com/ec2/) instance — to execute the data downloading requests
 * [AWS S3](https://aws.amazon.com/s3/) — [to host the static web pages](https://docs.aws.amazon.com/AmazonS3/latest/dev/WebsiteHosting.html) of the statistics.
 * [Chart.js](https://www.chartjs.org/) — JS diagrams on the front-end. 
