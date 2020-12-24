@@ -14,7 +14,7 @@
   - См. https://social.msdn.microsoft.com/Forums/sqlserver/en-US/c2860611-ef3d-4880-b168-253c1d643443/hyperlink-containing-in-excel?forum=exceldev
   - См. https://stackoverflow.com/questions/25070176/hyperlink-changes-from-to-20-20-when-clicked-in-excel
 
-Ограничение по числу стилей.
+# Ограничение по числу стилей в Apache POI
 Нельзя назначать свой стиль для любого числа ячеек. POI выбрасывает исключение:
 ```
 Caused by: java.lang.IllegalStateException: The maximum number of Cell Styles was exceeded. You can define up to 64000 style in a .xlsx Workbook
