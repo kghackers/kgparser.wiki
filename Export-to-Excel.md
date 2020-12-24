@@ -19,3 +19,5 @@
 ```
 Caused by: java.lang.IllegalStateException: The maximum number of Cell Styles was exceeded. You can define up to 64000 style in a .xlsx Workbook
 ```
+
+На самом деле, это ограничение Excel — см. https://docs.microsoft.com/en-us/office/troubleshoot/excel/too-many-different-cell-formats-in-excel
