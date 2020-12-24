@@ -21,3 +21,8 @@ Caused by: java.lang.IllegalStateException: The maximum number of Cell Styles wa
 ```
 
 На самом деле, это ограничение Excel — см. https://docs.microsoft.com/en-us/office/troubleshoot/excel/too-many-different-cell-formats-in-excel
+
+Решение: 
+- предсоздать все необходимые стили, в каждой ячейке доставить их из мэпы в контексте, а не создавать заново для каждой ячейки
+- нужны стили для чётных и нечётных рядов (разные background color).
+- _надеюсь_, это заодно и снизит размер сгенерированного файла.
