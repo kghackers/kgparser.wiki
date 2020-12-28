@@ -28,14 +28,24 @@ rm -r *
 ```
 See https://askubuntu.com/a/740808/975890
 
-# Zip a file
+# Working with Zip
+## Zip a file
 ```
 zip log-2020.12.28.zip ./kg.log
 ```
 See https://linuxize.com/post/how-to-zip-files-and-directories-in-linux/
 
-# Zip a directory
-**todo: add***
+## Zip a directory
+❗ relative path will be used within the zip
+```
+zip -r filename.zip directory
+```
+
+## List files in the zip file
+``
+less filename.zip
+``
+See https://stackoverflow.com/a/52602616/8534088
 
 # AWS
 ## S3
