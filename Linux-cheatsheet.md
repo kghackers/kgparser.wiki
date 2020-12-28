@@ -36,3 +36,20 @@ See https://linuxize.com/post/how-to-zip-files-and-directories-in-linux/
 
 # Zip a directory
 **todo: add***
+
+# AWS
+## S3
+## Copy to S3 bucket
+You need to pass the security credentials or to set a role on EC2 etc.
+
+With the same file name, `kparser` is S3 Bucket name.
+```
+ aws s3 cp log-2020.12.28.zip s3://kgparser
+```
+
+# Copy from S3 bucket to a local file
+This example is with setting the profile with ``--profile`` option.
+
+```
+aws s3 cp s3://kgparser/log-2020.12.28.zip ./log.zip --profile=dpopov-admin-kgparser
+```
