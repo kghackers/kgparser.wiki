@@ -27,3 +27,12 @@ See https://devconnected.com/how-to-count-files-in-directory-on-linux/
 rm -r *
 ```
 See https://askubuntu.com/a/740808/975890
+
+# Zip a file
+```
+zip log-2020.12.28.zip ./kg.log
+```
+See https://linuxize.com/post/how-to-zip-files-and-directories-in-linux/
+
+# Zip a directory
+**todo: add***
