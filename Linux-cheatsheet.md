@@ -39,15 +39,17 @@ See https://linuxize.com/post/how-to-zip-files-and-directories-in-linux/
 
 # AWS
 ## S3
-## Copy to S3 bucket
+### Copy to S3 bucket
+See https://docs.aws.amazon.com/cli/latest/reference/s3/cp.html#examples
+
 You need to pass the security credentials or to set a role on EC2 etc.
 
-With the same file name, `kparser` is S3 Bucket name.
+With the same file name, `kgparser` is S3 Bucket name.
 ```
  aws s3 cp log-2020.12.28.zip s3://kgparser
 ```
 
-# Copy from S3 bucket to a local file
+### Copy from S3 bucket to a local file
 This example is with setting the profile with ``--profile`` option.
 
 ```
