@@ -16,6 +16,12 @@ ls -l --block-size=M
 ```
 See https://unix.stackexchange.com/a/64150/360633
 
+# Get count of files in the current directory
+```
+ls | wc -l
+```
+See https://devconnected.com/how-to-count-files-in-directory-on-linux/
+
 # Remove everything from current dir recursively
 ```
 rm -r *
