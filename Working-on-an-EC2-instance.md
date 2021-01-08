@@ -12,3 +12,7 @@ NOT
 >  sudo growpart /dev/xvda1 1
 ```
 My filesystem was XFS
+
+
+# Allow EC2 instance access to S3 buckets
+https://aws.amazon.com/premiumsupport/knowledge-center/ec2-instance-access-s3-bucket/ 
