@@ -1,0 +1,1 @@
+https://cloudaffaire.com/how-to-install-git-in-aws-ec2-instance/ — how to install GIT
