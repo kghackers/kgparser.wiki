@@ -1,4 +1,5 @@
-https://cloudaffaire.com/how-to-install-git-in-aws-ec2-instance/ — how to install GIT
+# How to install GIT
+https://cloudaffaire.com/how-to-install-git-in-aws-ec2-instance/ 
 
 # Increase disk volume on EC2 instance
 https://aws.amazon.com/premiumsupport/knowledge-center/ebs-volume-size-increase/ — after increasing the volume size in the console, this works
