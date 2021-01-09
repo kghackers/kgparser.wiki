@@ -29,7 +29,7 @@
 `queries`: условия, какие проверяются, можно указывать несколько групп условия (безопасность, стиль и т.д.) или же писать свои условия и подключать их [Running Additional Queries](https://docs.github.com/en/free-pro-team@latest/github/finding-security-vulnerabilities-and-errors-in-your-code/configuring-code-scanning#running-additional-queries)
 Результаты анализа доступны во вкладке [Security](https://github.com/kghackers/kgparser/security) меню [Code Scanning Alerts](https://github.com/kghackers/kgparser/security/code-scanning) подменю [CodeQL](https://github.com/kghackers/kgparser/security/code-scanning?query=tool%3ACodeQL)
 
-## 3. codeql_java
+### 3. codeql_java
 В этой задаче клонируется репозиторий, устанавливается Java JDK 11, загружаются из кэша maven пакеты и инициализируется CodeQL с указанием настроек, подобно codeql_js
 Дополнительно в этой задаче есть шаг Autobuild, который автоматически собирает maven проект и потом производит анализ. Результаты доступны там же, где и результаты codeql_js 
 
