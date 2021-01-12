@@ -1,6 +1,9 @@
 # How to install GIT
 https://cloudaffaire.com/how-to-install-git-in-aws-ec2-instance/ 
 
+# How to install Java 11
+https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/amazon-linux-install.html
+
 # Increase disk volume on EC2 instance
 https://aws.amazon.com/premiumsupport/knowledge-center/ebs-volume-size-increase/ — after increasing the volume size in the console, this works
 
