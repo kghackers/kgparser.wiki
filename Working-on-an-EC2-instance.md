@@ -4,6 +4,11 @@ https://cloudaffaire.com/how-to-install-git-in-aws-ec2-instance/
 # How to install Java 11
 https://docs.aws.amazon.com/corretto/latest/corretto-11-ug/amazon-linux-install.html
 
+# How to install Maven
+https://acloudxpert.com/install-maven-on-amazon-linux-rhel/
+
+Also see https://docs.aws.amazon.com/neptune/latest/userguide/iam-auth-connect-prerq.html, but after 2nd sed the installation won't work.
+
 # Increase disk volume on EC2 instance
 https://aws.amazon.com/premiumsupport/knowledge-center/ebs-volume-size-increase/ — after increasing the volume size in the console, this works
 
