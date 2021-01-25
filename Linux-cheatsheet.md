@@ -20,6 +20,12 @@ See https://unix.stackexchange.com/a/64150/360633
 ```
 ls | wc -l
 ```
+
+For any directory 
+```
+ls ~/kg-work/json/2021-01-25\ 02-26-47/index-data | wc -l
+```
+
 See https://devconnected.com/how-to-count-files-in-directory-on-linux/
 
 # Remove everything from current dir recursively
